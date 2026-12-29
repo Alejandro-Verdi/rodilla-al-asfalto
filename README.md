@@ -13,7 +13,7 @@ Videojuego 3D de motos de gran premio, en español y en horizontal, para móvil,
 - Modo carrera: una historia de Moto2 a MotoGP, con contratos, decisiones con consecuencias y lesiones según el accidente
 - Clima que cambia en carrera, daños por piezas, sanciones y repeticiones de televisión
 - Perfil de piloto, vestuario, tienda con monedas del juego y retos diarios
-- Entrada como invitado, sin crear cuenta; el progreso se guarda en el navegador
+- Cuenta de piloto; el progreso se guarda en el navegador
 
 ## Cómo se juega
 
